@@ -7,12 +7,12 @@ Neste laboratório, o ataque em SMB foi conduzido como password spraying (poucas
 
 ---
 ## Ambiente Utilizado
-| Componente     | Detalhe                |
-|-----------------------------------------|
-| Hypervisor     | VirtualBox             |
-| Atacante       | Kali Linux             |
-| Alvo           | Metasploitable 2       |
-| Rede           | Host-only              |
+| Componente | Detalhe |
+|---|---|
+| Hypervisor | VirtualBox |
+| Atacante | Kali Linux |
+| Alvo | Metasploitable 2 |
+| Rede | Host-only |
 
 ### Topologia de rede
 [ Kali Linux ]
@@ -91,15 +91,15 @@ Não obtive nenhum resultado com sucesso
 ## 4. Recomendações de Mitigação
 Com base nas vulnerabilidades exploradas, seguem as recomendações de segurança:
 
-| Vulnerabilidade                                                      | Mitigação recomendada                                                         |
-|----------------------------------------------------------------------|-------------------------------------------------------------------------------|
-| Senhas fracas/padrão                                                 | Políticas de senha forte e complexidade mínima obrigatória                    |
-| Ausência de bloqueio de conta                                        | Implementar lockout após N tentativas falhas                                  |
-| Falta de MFA                                                         | Habilitar autenticação multifator (MFA) em todos os serviços críticos         |
-| Formulários web sem proteção                                         | Implementar CAPTCHA, rate limiting e WAF                                      |
-| SMB vulnerável                                                       | Desabilitar SMBv1, restringir enumeração anônima de usuários                  |
-| Falta de monitoramento                                               | Configurar alertas para múltiplas tentativas de login falhas (SIEM/IDS)       |
-| Exposição desnecessária de serviços                                  | Restringir acesso a FTP/SMB via firewall, usar VPN para acesso administrativo |
+| Vulnerabilidade| Mitigação recomendada|
+|---|---|
+| Senhas fracas/padrão| Políticas de senha forte e complexidade mínima obrigatória|
+| Ausência de bloqueio de conta| Implementar lockout após N tentativas falhas|
+| Falta de MFA| Habilitar autenticação multifator (MFA) em todos os serviços críticos|
+| Formulários web sem proteção| Implementar CAPTCHA, rate limiting e WAF|
+| SMB vulnerável| Desabilitar SMBv1, restringir enumeração anônima de usuários|
+| Falta de monitoramento| Configurar alertas para múltiplas tentativas de login falhas (SIEM/IDS)|
+| Exposição desnecessária de serviços| Restringir acesso a FTP/SMB via firewall, usar VPN para acesso administrativo|
 
 ---
 Projeto desenvolvido como parte do desafio de código da [Digital Innovation One (DIO)](https://www.dio.me/), por Luiza Degan De Rizzo.
